@@ -1,8 +1,8 @@
 {
   "name": "loker-api",
   "description": "API loker gratis & terupdate — aggregator 9 sumber (RemoteOK, Remotive, Jobicy, Arbeitnow, Kalibrr, Glints, Dealls, KitaLulus, Lokerbumn) dengan deskripsi lengkap + info perusahaan",
-  "generated_at": "2026-11-29T22:21:11.829Z",
-  "total": 752,
+  "generated_at": "2026-11-30T05:00:34.671Z",
+  "total": 742,
   "attribution": [
     {
       "name": "RemoteOK",
@@ -46,7 +46,7 @@
     "latest.json": "100 loker terbaru",
     "stats.json": "Statistik: jumlah per sumber/kategori/negara",
     "source/{name}.json": "Per sumber: remoteok, remotive, jobicy, arbeitnow, kalibrr, glints, dealls, kitalulus, lokerbumn",
-    "category/{name}.json": "Per kategori: other, hr, tech, design, finance, marketing, sales, support, legal, content, operations, health, data, education",
+    "category/{name}.json": "Per kategori: other, sales, marketing, operations, finance, tech, support, data, design, legal, health, hr, content",
     "country/{code}.json": "Per negara: ID, GLOBAL"
   }
 }
