@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-14T16:34:44.687Z",
-  "total": 744,
+  "generated_at": "2026-12-15T13:33:45.246Z",
+  "total": 734,
   "sources_failed": 0,
   "by_source": {
     "remoteok": 100,
-    "remotive": 12,
+    "remotive": 11,
     "jobicy": 100,
     "arbeitnow": 500,
     "kalibrr": 15,
     "glints": 30,
-    "dealls": 14,
+    "dealls": 17,
     "kitalulus": 30,
     "lokerbumn": 30
   },
   "by_category": {
-    "other": 165,
-    "tech": 184,
-    "marketing": 72,
-    "operations": 42,
-    "finance": 52,
-    "data": 17,
-    "support": 35,
-    "design": 21,
-    "sales": 103,
-    "hr": 16,
+    "other": 192,
+    "operations": 21,
+    "health": 17,
+    "design": 34,
+    "tech": 157,
+    "finance": 37,
+    "marketing": 64,
+    "support": 34,
     "legal": 10,
-    "content": 13,
-    "health": 7,
-    "education": 7
+    "education": 6,
+    "sales": 130,
+    "data": 13,
+    "hr": 12,
+    "content": 7
   },
   "by_country": {
-    "ID": 118,
-    "GLOBAL": 626
+    "ID": 122,
+    "GLOBAL": 612
   }
 }
